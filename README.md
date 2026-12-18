@@ -100,9 +100,9 @@ Dynamic format strings keep the numbers readable ($ amounts, %, "+0.00 mo", "+0.
 
 ## 6. Dashboard 1: Loan Portfolio Overview (done)
 
-6 KPI cards with "vs last year", a year-over-year trend, Top 10 States, Top 10 Industries and a filled map. Slicers: fiscal year, region, loan status.
+6 KPI cards with "vs last year", a year-over-year trend, Top 10 States, Top 10 Industries and an Azure bubble map of loan amount by state. Slicers: fiscal year, region, loan status.
 
-![Dashboard 1](screenshots/12-dashboard1/13-final-dashboard1-colors.png)
+![Dashboard 1](screenshots/12-dashboard1/14-final-dashboard1-azure-map.png)
 
 **What it tells a manager (FY2026):**
 
@@ -179,7 +179,7 @@ bi-portfolio/
 | FactLoan validation | [screenshots/09-star-schema/01-factloan-validation.png](screenshots/09-star-schema/01-factloan-validation.png) |
 | YoY combo chart | [screenshots/11-dax-yoy/01-yoy-combo-chart.png](screenshots/11-dax-yoy/01-yoy-combo-chart.png) |
 | Charge-offs by charge-off year | [screenshots/11-dax-yoy/02-chargeoff-by-chargeoff-year.png](screenshots/11-dax-yoy/02-chargeoff-by-chargeoff-year.png) |
-| Dashboard 1, final | [screenshots/12-dashboard1/13-final-dashboard1-colors.png](screenshots/12-dashboard1/13-final-dashboard1-colors.png) |
+| Dashboard 1, final (Azure map) | [screenshots/12-dashboard1/14-final-dashboard1-azure-map.png](screenshots/12-dashboard1/14-final-dashboard1-azure-map.png) |
 | Dashboard 2, first draft | [screenshots/13-dashboard2/01-first-draft.png](screenshots/13-dashboard2/01-first-draft.png) |
 | Dashboard 2, Loss Rate (100+ Loans) fix | [screenshots/13-dashboard2/05-loss-rate-100plus-column-chart.png](screenshots/13-dashboard2/05-loss-rate-100plus-column-chart.png) |
 | Dashboard 2, final | [screenshots/13-dashboard2/07-final-dashboard2.png](screenshots/13-dashboard2/07-final-dashboard2.png) |
