@@ -50,6 +50,8 @@ SBA CSV
   -> Power BI: model, Power Query labels, DAX measures, dashboards
 ```
 
+**SSIS package:** [ssis/SBA Loan Portfolio.dtsx](ssis/SBA%20Loan%20Portfolio.dtsx) (how it works and how to open it: [ssis/README.md](ssis/README.md)).
+
 **Star schema (schema `dw`):**
 
 | Table | One row per | Used for |
@@ -159,7 +161,7 @@ Viewing as the West manager, the Risk page shows **$281.16M** losses (vs $1.10bn
 ```
 bi-portfolio/
   sql/          01-11  database, staging, duplicates, profiling, fixes, star schema
-  ssis/         SSIS expressions and source query
+  ssis/         SSIS package (.dtsx), expressions and source query
   docs/         requirements, data dictionary, data-quality log, decision log,
                 progress log, project journal, dashboard how-to guides, RLS plan
   screenshots/  proof of each step (staging load -> dashboard)
