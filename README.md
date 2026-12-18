@@ -66,6 +66,10 @@ SBA CSV
 
 Every dimension (except dates) has an **Unknown row (key -1)**, so no loan is ever lost from the totals.
 
+**Power BI model view:** FactLoan in the middle with 6 dimensions (one-to-many, single direction). DimDate has 1 active relationship (approval date) and 3 inactive ones (first disbursement, paid in full, charge-off) used with `USERELATIONSHIP`. The `sec UserRegionAccess` table has no relationship on purpose: dynamic RLS reads it with `USERPRINCIPALNAME()`.
+
+![Power BI model view](screenshots/10-data-model/01-model-view.png)
+
 Every column and measure is explained in [`docs/data-dictionary.md`](docs/data-dictionary.md).
 
 ## 4. Data quality highlights
@@ -177,6 +181,7 @@ bi-portfolio/
 | Duplicates found | [screenshots/05-profiling/01-exact-duplicates-309-groups.png](screenshots/05-profiling/01-exact-duplicates-309-groups.png) |
 | Charge-off bigger than loan (430) | [screenshots/07-cross-column/01-chargeoff-bigger-than-loan-430.png](screenshots/07-cross-column/01-chargeoff-bigger-than-loan-430.png) |
 | FactLoan validation | [screenshots/09-star-schema/01-factloan-validation.png](screenshots/09-star-schema/01-factloan-validation.png) |
+| Power BI model view | [screenshots/10-data-model/01-model-view.png](screenshots/10-data-model/01-model-view.png) |
 | YoY combo chart | [screenshots/11-dax-yoy/01-yoy-combo-chart.png](screenshots/11-dax-yoy/01-yoy-combo-chart.png) |
 | Charge-offs by charge-off year | [screenshots/11-dax-yoy/02-chargeoff-by-chargeoff-year.png](screenshots/11-dax-yoy/02-chargeoff-by-chargeoff-year.png) |
 | Dashboard 1, final (Azure map) | [screenshots/12-dashboard1/14-final-dashboard1-azure-map.png](screenshots/12-dashboard1/14-final-dashboard1-azure-map.png) |
